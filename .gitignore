@@ -68,3 +68,6 @@ coverage/
 *.bak
 *.backup
 *.orig
+
+# Chrome拡張機能のメタデータ（自動生成）
+_metadata/

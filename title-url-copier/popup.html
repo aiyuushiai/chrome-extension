@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>タイトルURLコピー</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>タイトルURLコピー</h1>
+    </div>
+    
+    <div class="content">
+      <div class="info-section">
+        <div class="info-item">
+          <label>タイトル:</label>
+          <div class="value" id="pageTitle">読み込み中...</div>
+        </div>
+        <div class="info-item">
+          <label>URL:</label>
+          <div class="value url" id="pageUrl">読み込み中...</div>
+        </div>
+      </div>
+      
+      <div class="format-section">
+        <label for="formatSelect">コピー形式:</label>
+        <select id="formatSelect" class="format-select">
+          <option value="title-url">タイトル + URL</option>
+          <option value="url-title">URL + タイトル</option>
+          <option value="markdown">Markdown形式 [タイトル](URL)</option>
+          <option value="html">HTML形式 &lt;a href="URL"&gt;タイトル&lt;/a&gt;</option>
+          <option value="title-only">タイトルのみ</option>
+          <option value="url-only">URLのみ</option>
+        </select>
+      </div>
+      
+      <div class="preview-section">
+        <label>プレビュー:</label>
+        <div class="preview-box" id="preview">-</div>
+      </div>
+    </div>
+    
+    <div class="actions">
+      <button id="copyBtn" class="btn-primary">
+        <span class="btn-icon">📋</span>
+        コピー
+      </button>
+      <button id="refreshBtn" class="btn-secondary">
+        <span class="btn-icon">🔄</span>
+        更新
+      </button>
+    </div>
+    
+    <div class="status" id="status"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

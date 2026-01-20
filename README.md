@@ -1,56 +1,71 @@
-# 広告ブロック Chrome拡張機能
+# Chrome拡張機能コレクション
+
+このリポジトリには、便利なChrome拡張機能が含まれています。
+
+## 含まれる拡張機能
+
+### 1. 広告ブロック (ad-blocker)
 
 シンプルで効果的な広告ブロック拡張機能です。
 
-## 機能
-
+**機能:**
 - 主要な広告ネットワークのブロック
 - オン/オフ切り替え機能
 - ブロック数の統計表示
-- シンプルで使いやすいUI
 
-## インストール方法
-
-1. Chromeブラウザで `chrome://extensions/` を開く
-2. 右上の「デベロッパーモード」を有効にする
+**インストール方法:**
+1. Chromeで `chrome://extensions/` を開く
+2. 「デベロッパーモード」を有効化
 3. 「パッケージ化されていない拡張機能を読み込む」をクリック
-4. このフォルダを選択
+4. `ad-blocker` フォルダを選択
 
-## 使用方法
+詳細は [ad-blocker/README.md](ad-blocker/README.md) を参照してください。
 
-1. 拡張機能をインストールすると、自動的に広告ブロックが有効になります
-2. 拡張機能のアイコンをクリックして、ポップアップから設定を変更できます
-3. トグルスイッチで広告ブロックのオン/オフを切り替えられます
-4. ブロック数は自動的にカウントされます
+---
 
-## ファイル構造
+### 2. タイトルURLコピー (title-url-copier)
+
+WEBサイトのタイトルとURLを同時にコピーできる拡張機能です。
+
+**機能:**
+- 現在のタブのタイトルとURLを取得
+- 6種類のコピー形式に対応
+  - タイトル + URL
+  - URL + タイトル
+  - Markdown形式
+  - HTML形式
+  - タイトルのみ
+  - URLのみ
+- コピー前のプレビュー表示
+
+**インストール方法:**
+1. Chromeで `chrome://extensions/` を開く
+2. 「デベロッパーモード」を有効化
+3. 「パッケージ化されていない拡張機能を読み込む」をクリック
+4. `title-url-copier` フォルダを選択
+
+詳細は [title-url-copier/README.md](title-url-copier/README.md) を参照してください。
+
+## フォルダ構造
 
 ```
-拡張機能/
-├── manifest.json      # 拡張機能の設定ファイル
-├── background.js      # バックグラウンドスクリプト
-├── popup.html         # ポップアップUI
-├── popup.js           # ポップアップのロジック
-├── popup.css          # ポップアップのスタイル
-├── rules.json         # 広告ブロックルール
-├── icons/             # アイコンファイル（要追加）
-├── README.md          # このファイル
-└── .gitignore         # Git除外設定
+chrome-extension/
+├── ad-blocker/          # 広告ブロック拡張機能
+│   ├── manifest.json
+│   ├── background.js
+│   ├── popup.html
+│   ├── popup.js
+│   ├── popup.css
+│   ├── rules.json
+│   └── icons/
+├── title-url-copier/    # タイトルURLコピー拡張機能
+│   ├── manifest.json
+│   ├── popup.html
+│   ├── popup.js
+│   ├── popup.css
+│   └── icons/
+└── README.md            # このファイル
 ```
-
-## 開発
-
-### 必要なアイコン
-
-`icons/` フォルダに以下のサイズのアイコンを追加してください：
-- icon16.png (16x16)
-- icon48.png (48x48)
-- icon128.png (128x128)
-
-### カスタマイズ
-
-- `rules.json` を編集して、ブロックする広告ドメインを追加・削除できます
-- `popup.css` を編集してUIの見た目をカスタマイズできます
 
 ## ライセンス
 
